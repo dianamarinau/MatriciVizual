@@ -1,0 +1,10 @@
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\bin\Debug\MatriciVizual.exe.config
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\bin\Debug\MatriciVizual.exe
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\bin\Debug\MatriciVizual.pdb
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.csproj.AssemblyReference.cache
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.Form1.resources
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.Properties.Resources.resources
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.csproj.GenerateResource.cache
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.csproj.CoreCompileInputs.cache
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.exe
+C:\Users\marin\Facultate_Promotia_2024_2027\Algoritmi Fundamentali\Algoritmi\MatriciVizual\MatriciVizual\obj\Debug\MatriciVizual.pdb
